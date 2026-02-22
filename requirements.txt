@@ -1,0 +1,4 @@
+google-generativeai
+tqdm
+python-dotenv
+datasets
